@@ -1,4 +1,4 @@
-# Bonk! Sanctuary
+# Bonk-Sanctuary
 
 A cute, sticker-art inspired top-down arena survival browser game built with HTML5 Canvas, CSS, and vanilla JavaScript.
 
