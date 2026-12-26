@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bonked! — Lobby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-page="lobby">
+  <div class="wrap">
+    <header class="surface">
+      <div>
+        <span class="badge">Sticker Arena Remix</span>
+        <h1>Bonk! Sanctuary</h1>
+      </div>
+      <div class="header-actions">
+        <div id="rankPill" class="rank-pill">LVL 1 • Beginner</div>
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle color theme">🌙 Dark Mode</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="surface card">
+        <div class="hero-stage">
+          <div id="heroPreview" class="sticker"></div>
+          <div>
+            <div class="section-title">Choose Your Defender</div>
+            <div class="hero-picker" id="heroPicker"></div>
+            <ul class="controls-list">
+              <li><b>Move:</b> WASD / Arrow Keys (or touch stick)</li>
+              <li><b>Attack:</b> Space / Click</li>
+              <li><b>Dash:</b> Shift</li>
+              <li><b>Pick up weapon:</b> E</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-title">Rival Swarm Tiers</div>
+        <div class="showcase-row">
+          <div class="mini-card">🟢 Gloop Slime<br><span>Slow • 15 XP</span></div>
+          <div class="mini-card">🟣 Bramble Gremlin<br><span>Fast • 35 XP</span></div>
+          <div class="mini-card">🟠 Cinder Hulk<br><span>Tank • 75 XP</span></div>
+        </div>
+
+        <div class="xp-box">
+          <div class="xp-top">
+            <span id="lvlLabel">LVL 1 Beginner</span>
+            <span id="xpLabel">0 / 500 XP</span>
+          </div>
+          <div class="bar-outer"><div class="bar-fill" id="xpFill"></div></div>
+        </div>
+
+        <div class="mode-box">
+          <div class="section-title">Pace Mode</div>
+          <div class="mode-picker" id="modePicker">
+            <button class="mode-btn" type="button" data-mode="slow">🐢 Slow Run</button>
+            <button class="mode-btn" type="button" data-mode="normal">⚡ Normal</button>
+            <button class="mode-btn" type="button" data-mode="fast">🔥 Fast Run</button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn-play" id="playBtn" type="button">ENTER ARENA</button>
+          <button class="btn-reset" id="resetBtn" type="button">RESET XP</button>
+        </div>
+      </section>
+
+      <aside class="surface card">
+        <div class="quest-header">
+          <strong>Sanctuary Quests</strong>
+          <span id="qCount">0 / 4</span>
+        </div>
+        <div id="qList"></div>
+        <div class="quest-detail" id="qDetail">Click a quest to see XP remaining.</div>
+      </aside>
+    </div>
+
+    <!-- <footer>
+      Inspired by a friend
+      <a href="https://kierath9.github.io/Zombie-run/GameProject.html" target="_blank" rel="noopener noreferrer"><em>Zombie Run</em></a>
+      prototype • Built for GitHub Pages &amp; QR play
+    </footer> -->
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

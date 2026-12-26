@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Bonk! Sanctuary — Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-page="game" class="game-body">
+  <canvas id="c"></canvas>
+
+  <div class="hud surface">
+    <div id="lvlText">LVL 1 Beginner</div>
+    <div class="bar"><div id="xpFill"></div></div>
+    <div id="hpText">HP: 150 / 150</div>
+    <div id="wpnText">Twig Blade (25)</div>
+  </div>
+
+  <div class="top-actions">
+    <button class="top-btn" id="themeBtn" type="button" aria-label="Toggle color theme">🌙 Dark</button>
+    <button class="top-btn" id="muteBtn" type="button">SFX: ON</button>
+    <button class="top-btn" id="lobbyBtn" type="button">LOBBY</button>
+  </div>
+
+  <div class="dash-meter surface" id="dashMeter" aria-label="Dash cooldown">
+    <div class="dash-meter-top">
+      <span>DASH</span>
+      <span id="dashStatus">READY</span>
+    </div>
+    <div class="dash-track">
+      <div class="dash-fill" id="dashFill"></div>
+    </div>
+  </div>
+
+  <div class="touch-ui">
+    <div class="stick" id="stick"><div class="stick-knob" id="knob"></div></div>
+    <div class="pad">
+      <button id="btnE" type="button">E</button>
+      <button id="btnDash" type="button">DASH</button>
+      <button id="btnAtk" type="button" class="btn-bonk">BONK</button>
+    </div>
+  </div>
+
+  <div class="overlay" id="overModal">
+    <div class="modal surface">
+      <h2>Bonked!</h2>
+      <p id="overStats"></p>
+      <button class="top-btn btn-retry" id="retryBtn" type="button">PLAY AGAIN</button>
+      <button class="top-btn" id="overLobbyBtn" type="button">LOBBY</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
